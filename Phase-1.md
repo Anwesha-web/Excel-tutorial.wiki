@@ -180,4 +180,230 @@ Ctrl + T
 Tick:
 
 ```text
-My
+My table has headers
+```
+
+Click OK.
+
+---
+
+## What Happens?
+
+- Filter arrows appear in headers  
+- Better formatting  
+- Auto formulas  
+- Auto expansion
+
+---
+
+## 4B. Add Total (Table Formula)
+
+```excel
+=SUM([@Math]:[@English])
+```
+
+Excel auto fills whole column.
+
+---
+
+## 5B. Add Average
+
+```excel
+=AVERAGE([@Math]:[@English])
+```
+
+---
+
+## 6B. Add Result
+
+```excel
+=IF([@Average]>=40,"Pass","Fail")
+```
+
+---
+
+## 7B. Summary Formulas (Table Method)
+
+If table name is **Table1**
+
+### Highest Total
+
+```excel
+=MAX(Table1[Total])
+```
+
+### Lowest Total
+
+```excel
+=MIN(Table1[Total])
+```
+
+### Number of Students
+
+```excel
+=COUNT(Table1[Total])
+```
+
+### Class Average
+
+```excel
+=AVERAGE(Table1[Total])
+```
+
+---
+
+## Why Table Method Is Better
+
+- Auto expands when new row added  
+- Formulas auto apply  
+- Cleaner formulas  
+- Best for Pivot Tables  
+- Best for dashboards
+
+---
+
+## Formula Comparison
+
+### Normal Formula
+
+```excel
+=SUM(B2:D2)
+```
+
+### Table Formula
+
+```excel
+=SUM([@Math]:[@English])
+```
+
+Meaning:
+
+```text
+Sum current row values from Math to English
+```
+
+---
+
+## Add New Student Test
+
+Add below last row:
+
+```text
+Ritu | 88 | 90 | 91
+```
+
+### Normal Range
+
+May need to drag formulas again.
+
+### Table
+
+Auto expands + formulas auto apply.
+
+---
+
+## 8. Sort Data
+
+Use header arrows.
+
+Example:
+
+Sort **Total** from Largest to Smallest.
+
+Topper comes first.
+
+---
+
+## 9. Filter Data
+
+Show only:
+
+- Pass students  
+- Fail students  
+- Specific names
+
+---
+
+## 10. Freeze Panes
+
+Go to:
+
+```text
+View → Freeze Top Row
+```
+
+Header stays visible while scrolling.
+
+---
+
+## 11. Find & Replace
+
+Shortcut:
+
+```text
+Ctrl + H
+```
+
+Example:
+
+```text
+Rahul → Rahul Sharma
+```
+
+---
+
+## 12. Final Output
+
+```text
+---------------------------------------------------------
+Name   Math Science English Total Avg Result
+Rahul   78    82      75    235 78.3 Pass
+Priya   92    88      91    271 90.3 Pass
+Amit    55    60      58    173 57.7 Pass
+Neha    40    35      45    120 40.0 Pass
+Karan   68    72      70    210 70.0 Pass
+---------------------------------------------------------
+```
+
+---
+
+## 13. Practice Tasks
+
+1. Build using normal formulas  
+2. Convert same data to table  
+3. Compare formulas  
+4. Add 5 students and test auto expansion
+
+---
+
+## 14. Interview Answer
+
+> I am comfortable using both standard Excel formulas and structured table references. I prefer Excel Tables for scalable reporting and dynamic datasets.
+
+---
+
+## 15. Real Data Analyst Habit
+
+Whenever you receive raw data:
+
+```text
+Step 1 = Convert to Table
+```
+
+---
+
+## Next Phase
+
+### Phase 2: Essential Data Analyst Excel
+
+- IF  
+- COUNTIF  
+- SUMIF  
+- COUNTIFS  
+- SUMIFS  
+- LEFT / RIGHT / MID  
+- TRIM / CONCAT  
+- TODAY / MONTH / YEAR / DATEDIF  
+
+### Project:
+Employee Attendance & Salary Report
